@@ -49,4 +49,4 @@
 
 ### 참고자료
 
-- [Spring Docs](https://docs.spring.io/spring-restdocs/docs/current/reference/html5/)
+- [Spring Docs](https://docs.spring.io/spring-restdocs/docs/current/reference/htmlsingle/)
