@@ -14,7 +14,7 @@
 
 - [RAG란?](https://github.com/lcomment/development-recipes/blob/main/AI/RAG/rag.md)
 - [임베딩과 벡터 검색](https://github.com/lcomment/development-recipes/blob/main/AI/RAG/임베딩과_벡터_검색.md)
-- 벡터 데이터베이스
+- [벡터 데이터베이스](https://github.com/lcomment/development-recipes/blob/main/AI/RAG/벡터_데이터베이스.md)
 - 청킹(Chunking) 전략
 - RAG 평가 지표 (Hit@k, MRR, nDCG)
 - 검색 품질 개선 (Reranking, Hybrid Search)
