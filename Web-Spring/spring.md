@@ -37,10 +37,12 @@
 - [더티 체킹 (Dirty Checking)](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/dirtyChecking.md)
 - [영속성 컨텍스트 (Persistence Context)](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/영속성_컨텍스트.md)
 - [N+1 문제](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/n_plus_1.md)
+- [Spring Data JPA의 동작 원리](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/spring_data_jpa.md)
 
 ## Redis
 
 - [Redisson의 RLock](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/redis/Redisson의_RLock.md)
+- [락 없이 동시성 제어하기 (INCR, Lua Script)](https://github.com/lcomment/development-recipes/blob/main/Language/Java/락_없는_동시성_제어.md)
 
 ## Spring REST Docs
 
@@ -59,4 +61,5 @@
 - [Spring Boot의 devtools의 개념과 기능](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/devtools.md)
 - [Swagger로 API 명세하기](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/swagger.md)
 - [RestTemplate](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/restTemplate.md)
+- [HikariCP와 커넥션 풀](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/hikariCP.md)
 - [@Async 어노테이션을 활용한 비동기 처리](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Async_어노테이션을_활용한_비동기.md)
