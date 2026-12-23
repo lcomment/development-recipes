@@ -37,6 +37,7 @@
 - [데이터베이스 정규화 (Normalization)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/normalization.md)
 - [트랜잭션(Transaction)과 ACID](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/transaction.md)
 - [트랜잭션의 격리 수준 (Transaction Isolation Level)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/트랜잭션_격리수준.md)
+- [DB 락과 동시성 제어](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/락과_동시성_제어.md)
 - [인덱스와 인덱스를 사용하면 안되는 경우](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/index.md)
 - SQL
   - [DDL, DML, DCL, TCL](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Database/SQL/ddl_dml_dcl_tcl.md)
