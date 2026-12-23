@@ -37,3 +37,9 @@
 - 구글 드라이브 설계
 - 실시간 투표 시스템 설계
 - 실시간 Live 방송 시스템 설계
+
+## 분산 시스템 패턴
+
+- [분산 트랜잭션](https://github.com/lcomment/development-recipes/blob/main/System%20Design/분산_트랜잭션.md)
+- [트랜잭셔널 아웃박스 패턴](https://github.com/lcomment/development-recipes/blob/main/System%20Design/트랜잭셔널_아웃박스.md)
+- [서킷 브레이커](https://github.com/lcomment/development-recipes/blob/main/System%20Design/서킷_브레이커.md)
