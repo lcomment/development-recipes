@@ -10,6 +10,8 @@
 - [web.xml, root-context.xml, servlet-context.xml](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/basic/springConfig.md)
 - [Bean과 Bean 등록 방법](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/basic/bean.md)
 - [BeanFactory와 BeanDefinition](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/basic/aboutBeanFactory.md)
+- [Spring AOP와 프록시](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/basic/aop.md)
+- [@Transactional과 트랜잭션 전파](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/basic/transactional.md)
 
 ## Spring MVC
 
@@ -33,6 +35,8 @@
 - [JPQL (Java Persistence Query Language)](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/jpql.md)
 - [Entity에 Setter를 지양해야 하는 이유](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/entitySetter.md)
 - [더티 체킹 (Dirty Checking)](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/dirtyChecking.md)
+- [영속성 컨텍스트 (Persistence Context)](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/영속성_컨텍스트.md)
+- [N+1 문제](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/Jpa/n_plus_1.md)
 
 ## Redis
 
