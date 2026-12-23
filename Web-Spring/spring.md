@@ -53,6 +53,7 @@
 - [JUnit이란?](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/test/JUnit.md)
 - [JUnit5의 Extension](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/test/JUnit5_Extension.md)
 - [SpringExtension](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/test/SpringExtension.md)
+- [TestContainer를 활용한 통합 테스트](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/test/TestContainer를_활용한_통합_테스트.md)
 
 ## 기타
 

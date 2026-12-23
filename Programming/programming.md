@@ -6,6 +6,7 @@
 
 - [객체 지향 프로그래밍 (Object-Oriented Programming)](https://github.com/lcomment/development-recipes/blob/main/Programming/Object-Orientation/oop.md)
 - [객체 지향 개발방법론 (Object-Oriented Design)](https://github.com/lcomment/development-recipes/blob/main/Programming/Object-Orientation/ood.md)
+- [트랜잭션 스크립트 패턴과 도메인 모델 패턴](https://github.com/lcomment/development-recipes/blob/main/Programming/Object-Orientation/transaction_domain.md)
 
 ## Test
 

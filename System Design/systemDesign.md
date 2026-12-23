@@ -21,7 +21,7 @@
 - [예제) SNS 시스템 규모 추정](https://github.com/lcomment/development-recipes/blob/main/System%20Design/SNS_시스템_규모_추정.md)
 - [예제) 홈페이지 시스템 규모 추정](https://github.com/lcomment/development-recipes/blob/main/System%20Design/홈페이지_시스템_규모_추정.md)
 
-## Ch03. 기출 문제
+## Ch04. 기출 문제
 
 - [Rate Limiter 설계](https://github.com/lcomment/development-recipes/blob/main/System%20Design/처리율_제한_장치.md)
 - [Consistent Hash 설계](https://github.com/lcomment/development-recipes/blob/main/System%20Design/안정_해시.md)
@@ -38,7 +38,7 @@
 - 실시간 투표 시스템 설계
 - 실시간 Live 방송 시스템 설계
 
-## 분산 시스템 패턴
+## Ch05. 분산 시스템 패턴
 
 - [분산 트랜잭션](https://github.com/lcomment/development-recipes/blob/main/System%20Design/분산_트랜잭션.md)
 - [트랜잭셔널 아웃박스 패턴](https://github.com/lcomment/development-recipes/blob/main/System%20Design/트랜잭셔널_아웃박스.md)

@@ -4,9 +4,6 @@
   <img src="https://img.shields.io/badge/Author-lcomment-FFFFFF.svg?style=flat-square">
   <img src="https://img.shields.io/github/last-commit/lcomment/development-recipes"/> 
   <img src="https://img.shields.io/github/license/lcomment/development-recipes"/> 
-  <a href="https://hits.seeyoufarm.com">
-    <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Flcomment%2Fdevelopment-recipes&count_bg=%23CA9ACC&title_bg=%23555555&icon=&icon_color=%23E7E7E7&title=hits&edge_flat=false"/>
-  </a> 
   <br>
   <img src="https://img.shields.io/github/stars/lcomment/development-recipes"/>
   <img src="https://img.shields.io/github/forks/lcomment/development-recipes">
@@ -75,20 +72,24 @@
 - 웹 크롤링 (Web Crawling)
 - ORM (Object-Relational Mapping)
 
+<br>
+
 ## **[📖 Spring Framework Recipe](https://github.com/lcomment/development-recipes/blob/main/Web-Spring/spring.md)**
 
-- Spring & Spring Boot
+- Spring & Spring Boot (AOP, @Transactional)
 - Spring MVC
 - Spring Security
 - MyBatis
-- JPA
+- JPA (영속성 컨텍스트, N+1, Spring Data JPA)
 - Redis
 - Spring REST Docs
-- Test (JUnit, mockito, kotest)
+- Test (JUnit, TestContainer)
+- HikariCP와 커넥션 풀
+- @Async를 활용한 비동기 처리
 - Java 개발의 필수, Lombok
 - Swagger로 API 명세하기
 
-</br>
+<br>
 
 ## **[📖 Node js Recipe](https://github.com/lcomment/development-recipes/blob/main/Web-Node/node.md)**
 
@@ -111,6 +112,7 @@
 - 시스템 컴포넌트
 - 개략적 규모 추정
 - 기출 문제
+- 분산 시스템 패턴
 
 <br>
 
@@ -125,6 +127,17 @@
 - AI 엔지니어링 패러다임
 - 실전 운영
 - Claude Code
+
+<br>
+
+## **📖 Certification Recipe**
+
+- SQLD
+  - [1과목 1장: 데이터 모델링의 이해](https://github.com/lcomment/development-recipes/blob/main/Certification/sqld/ch1-1.md)
+  - [1과목 2장: 데이터 모델과 SQL](https://github.com/lcomment/development-recipes/blob/main/Certification/sqld/ch1-2.md)
+  - [2과목 1장: SQL 기본](https://github.com/lcomment/development-recipes/blob/main/Certification/sqld/ch2-1.md)
+  - [2과목 2장: SQL 활용](https://github.com/lcomment/development-recipes/blob/main/Certification/sqld/ch2-2.md)
+  - [2과목 3장: 관리 구문](https://github.com/lcomment/development-recipes/blob/main/Certification/sqld/ch2-3.md)
 
 <br>
 

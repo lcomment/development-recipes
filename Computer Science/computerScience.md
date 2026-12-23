@@ -23,7 +23,7 @@
   - 혼잡제어 (Congestion Control)
 - [Blocking/Non-Blocking과 Synchronous/Asynchronous](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/blockNnonNsyncNasync.md)
 - [HTTP와 HTTPS](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/httpNhttps.md)
-- [로드 벨런싱 (Load-Balancing)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/loadBalancing.md)
+- [로드 밸런싱 (Load-Balancing)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/loadBalancing.md)
 - [포트와 포트포워딩](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/port-forwarding.md)
 - [프록시 서버](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/Network/proxy.md)
 
@@ -49,6 +49,7 @@
 
 - [SOLID](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/SW%20Engineering/solid.md)
 - [팩토리 패턴 (Factory Pattern)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/SW%20Engineering/factoryPattern.md)
+- [데코레이터 패턴 (Decorator Pattern)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/SW%20Engineering/decorator_pattern.md)
 - [MVC 패턴 (MVC Pattern)](https://github.com/lcomment/development-recipes/blob/main/Computer%20Science/SW%20Engineering/mvc.md)
 
 ## Data Structure

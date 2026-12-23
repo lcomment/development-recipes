@@ -1,4 +1,4 @@
-# DevOps and Cloud Recipe
+# Web Basic Recipe
 
 &nbsp; Web 관련 기초 레시피 입니다. 필요한 레시피를 편하게 얻어가시고, 원하는 레시피는 `ISSUE`에 등록, 추가하고 싶은 레시피와 잘못된 레시피는 `PR`에 등록해주시면 감사하겠습니다.
 
