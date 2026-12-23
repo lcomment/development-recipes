@@ -21,10 +21,20 @@
 
 <br>
 
-> ### 2. IS NULL or NOT NULL을 사용 할 경우
+> ### 2. IS NULL or IS NOT NULL을 사용 할 경우 (DBMS마다 다름)
 
-- `IS NULL` → NULL은 value에 들어가지 않음
-- `IS NOT NULL` → 인덱스는 NULL이 없으므로 `Full Scan`
+**MySQL (InnoDB)**
+
+- NULL도 인덱스에 저장되므로 `인덱스 사용 가능`
+- `IS NULL` → `column = 상수`와 동일한 방식으로 최적화
+- `IS NOT NULL` → `Range Scan` 가능
+- 단, 조건에 해당하는 데이터가 많으면 옵티마이저가 `Full Scan`을 선택할 수 있음
+
+**Oracle (B-Tree 인덱스)**
+
+- 인덱스를 구성하는 `모든 컬럼이 NULL`인 행은 인덱스에 저장하지 않음
+- `IS NULL` → 단일 컬럼 인덱스로는 찾을 수 없으므로 `Full Scan`
+- `IS NOT NULL` → 인덱스를 사용할 수 있지만, 해당하는 데이터가 많으면 `Full Scan`이 유리
 
 <br>
 
@@ -52,3 +62,5 @@
 - [@ggancho](https://ggancho.tistory.com/16)
 - [@inpa](https://inpa.tistory.com/entry/MYSQL-📚-인덱스index-핵심-설계-사용-문법-💯-총정리)
 - [jojoldu](https://jojoldu.tistory.com/243)
+- [MySQL 8.0 - IS NULL Optimization](https://dev.mysql.com/doc/refman/8.0/en/is-null-optimization.html)
+- [Oracle 19c - Indexes and Index-Organized Tables](https://docs.oracle.com/en/database/oracle/oracle-database/19/cncpt/indexes-and-index-organized-tables.html)
